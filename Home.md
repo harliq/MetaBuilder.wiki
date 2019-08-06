@@ -1,7 +1,7 @@
 # Welcome to the MetaBuilder wiki!
 
-### Website for MiMB is  [http://www.harliq.net/mimb/](http://www.harliq.net/mimb/)
-### Download here:  [http://www.harliq.net/mimb/download.html](http://www.harliq.net/mimb/download.html)
+### Website for MiMB is  [https://harliq.github.io/MetaBuilder/index.html](https://harliq.github.io/MetaBuilder/index.html)
+### Download here:  [https://harliq.github.io/MetaBuilder/download.html](https://harliq.github.io/MetaBuilder/download.html)
 
 MiMB not meant to be a direct Meta Editor. It is meant to build XML files that are then exported to the meta format that Virinidi Tank can use. Using this editor will allow you to create rules quickly, allowing you to get your bots working faster. 
 
